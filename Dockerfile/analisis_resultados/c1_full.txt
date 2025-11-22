@@ -1,0 +1,18 @@
+    4   0.001638   172.19.0.2 → 172.19.0.3   SSH 107 Server: Protocol (SSH-2.0-OpenSSH_9.0p1 Ubuntu-1ubuntu7.3)
+    6   0.001690   172.19.0.3 → 172.19.0.2   SSH 107 Client: Protocol (SSH-2.0-OpenSSH_7.3p1 Ubuntu-1ubuntu0.1)
+    8   0.002329   172.19.0.3 → 172.19.0.2   SSHv2 1498 Client: Key Exchange Init
+   10   0.003910   172.19.0.2 → 172.19.0.3   SSHv2 1146 Server: Key Exchange Init
+   11   0.005882   172.19.0.3 → 172.19.0.2   SSHv2 114 Client: Elliptic Curve Diffie-Hellman Key Exchange Init
+   12   0.012231   172.19.0.2 → 172.19.0.3   SSHv2 662 Server: Elliptic Curve Diffie-Hellman Key Exchange Reply, New Keys, Encrypted packet (len=316)
+   14   5.812037   172.19.0.3 → 172.19.0.2   SSHv2 82 Client: New Keys
+   16   5.852714   172.19.0.3 → 172.19.0.2   SSHv2 110 Client: Encrypted packet (len=44)
+   18   5.852909   172.19.0.2 → 172.19.0.3   SSHv2 110 Server: Encrypted packet (len=44)
+   20   5.853079   172.19.0.3 → 172.19.0.2   SSHv2 134 Client: Encrypted packet (len=68)
+   21   5.859644   172.19.0.2 → 172.19.0.3   SSHv2 118 Server: Encrypted packet (len=52)
+   23  24.269955   172.19.0.3 → 172.19.0.2   SSHv2 214 Client: Encrypted packet (len=148)
+   25  24.315690   172.19.0.2 → 172.19.0.3   SSHv2 94 Server: Encrypted packet (len=28)
+   27  24.315996   172.19.0.3 → 172.19.0.2   SSHv2 178 Client: Encrypted packet (len=112)
+   29  24.352513   172.19.0.2 → 172.19.0.3   SSHv2 694 Server: Encrypted packet (len=628)
+   31  24.392747   172.19.0.2 → 172.19.0.3   SSHv2 110 Server: Encrypted packet (len=44)
+   33  24.393110   172.19.0.3 → 172.19.0.2   SSHv2 442 Client: Encrypted packet (len=376)
+   34  24.407292   172.19.0.2 → 172.19.0.3   SSHv2 174 Server: Encrypted packet (len=108)
